@@ -47,10 +47,10 @@ It provides an intuitive interface for creating tasks, tracking completion progr
   </tr>
   <tr>
     <td align="center">
-      <img src="screenshots/home.png" alt="TaskFlow Home Page" width="100%">
+      <img src="Screenshots/home.png" alt="TaskFlow Home Page" width="100%">
     </td>
     <td align="center">
-      <img src="screenshots/dashboard.png" alt="TaskFlow Dashboard" width="100%">
+      <img src="Screenshots/dashboard.png" alt="TaskFlow Dashboard" width="100%">
     </td>
   </tr>
 </table>
@@ -64,10 +64,10 @@ It provides an intuitive interface for creating tasks, tracking completion progr
   </tr>
   <tr>
     <td align="center">
-      <img src="screenshots/tasks.png" alt="TaskFlow Task Management" width="100%">
+      <img src="Screenshots/tasks.png" alt="TaskFlow Task Management" width="100%">
     </td>
     <td align="center">
-      <img src="screenshots/contact.png" alt="TaskFlow Contact Form" width="100%">
+      <img src="Screenshots/contact.png" alt="TaskFlow Contact Form" width="100%">
     </td>
   </tr>
 </table>
@@ -80,7 +80,7 @@ It provides an intuitive interface for creating tasks, tracking completion progr
   </tr>
   <tr>
     <td align="center">
-      <img src="screenshots/footer.png" alt="TaskFlow Website Footer" width="100%">
+      <img src="Screenshots/footer.png" alt="TaskFlow Website Footer" width="100%">
     </td>
   </tr>
 </table>
