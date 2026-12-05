@@ -1,8 +1,15 @@
 # 🚀 TaskFlow – Smart Task Management Website
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Responsive-Design-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Responsive-Design-8A2BE2?style=for-the-badge)" alt="Responsive Design"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Responsive-Design-8A2BE2?style=for-the-badge" alt="Responsive Design">
+</p>
 
-\<p align="center">   A modern and responsive task management website designed to help users organize daily activities, track productivity, and manage tasks efficiently. \</p>
+<p align="center">
+  A modern and responsive task management website designed to help users organize daily activities, track productivity, and manage tasks efficiently.
+</p>
 
 ---
 
@@ -11,6 +18,8 @@
 **TaskFlow** is a smart task management website developed using HTML5, CSS3, and JavaScript.
 
 It provides an intuitive interface for creating tasks, tracking completion progress, filtering tasks, and managing daily activities. The application uses browser Local Storage to preserve tasks even after refreshing the page.
+
+---
 
 ## ✨ Features
 
@@ -31,29 +40,64 @@ It provides an intuitive interface for creating tasks, tracking completion progr
 
 ### 🏠 Home and Dashboard
 
-\<table>   \<tr>     \<th width="50%">Home Page\</th>     \<th width="50%">Productivity Dashboard\</th>   \</tr>   \<tr>     \<td align="center">       \<img src="screenshots/home.png" alt="TaskFlow Home Page" width="100%">     \</td>     \<td align="center">       \<img src="screenshots/dashboard.png" alt="TaskFlow Dashboard" width="100%">     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <th width="50%">Home Page</th>
+    <th width="50%">Productivity Dashboard</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/home.png" alt="TaskFlow Home Page" width="100%">
+    </td>
+    <td align="center">
+      <img src="screenshots/dashboard.png" alt="TaskFlow Dashboard" width="100%">
+    </td>
+  </tr>
+</table>
 
 ### 📝 Task Management and Contact
 
-\<table>   \<tr>     \<th width="50%">Task Management\</th>     \<th width="50%">Contact Section\</th>   \</tr>   \<tr>     \<td align="center">       \<img src="screenshots/tasks.png" alt="TaskFlow Task Management" width="100%">     \</td>     \<td align="center">       \<img src="screenshots/contact.png" alt="TaskFlow Contact Form" width="100%">     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <th width="50%">Task Management</th>
+    <th width="50%">Contact Section</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/tasks.png" alt="TaskFlow Task Management" width="100%">
+    </td>
+    <td align="center">
+      <img src="screenshots/contact.png" alt="TaskFlow Contact Form" width="100%">
+    </td>
+  </tr>
+</table>
 
-### 🔻 Footer
+### 🔻 Website Footer
 
-\<table>   \<tr>     \<th>Website Footer\</th>   \</tr>   \<tr>     \<td align="center">       \<img src="screenshots/footer.png" alt="TaskFlow Footer" width="100%">     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <th>Footer Section</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/footer.png" alt="TaskFlow Website Footer" width="100%">
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Technologies Used
 
-| Technology    | Purpose                                    |
-| ------------- | ------------------------------------------ |
-| HTML5         | Website structure                          |
-| CSS3          | Styling, animations, and responsive layout |
-| JavaScript    | DOM manipulation and functionality         |
-| Local Storage | Persistent browser-side task storage       |
-| Flexbox       | Flexible layouts                           |
-| CSS Grid      | Structured page layouts                    |
-| Media Queries | Responsive design                          |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling, animations, and responsive layout |
+| JavaScript | DOM manipulation and functionality |
+| Local Storage | Persistent browser-side task storage |
+| Flexbox | Flexible layouts |
+| CSS Grid | Structured page layouts |
+| Media Queries | Responsive design |
 
 ---
 
@@ -82,20 +126,20 @@ TaskFlow/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/TaskFlow.git
+   git clone https://github.com/Sunilgowda2003/TaskFlow.git
    ```
 
-2. Open the project folder:
+2. Navigate to the project directory:
 
    ```bash
    cd TaskFlow
    ```
 
-3. Open `index.html` in your browser.
+3. Open the `index.html` file in your browser.
 
-4. Start managing your tasks with TaskFlow!
+4. Start managing your daily tasks with TaskFlow!
 
-No additional installation or dependencies are required.
+**Note:** No additional installation or dependencies are required.
 
 ---
 
@@ -106,7 +150,7 @@ TaskFlow uses the browser's Local Storage API to save task information.
 - Newly created tasks are saved automatically.
 - Task completion status is preserved.
 - Deleted tasks remain deleted after refreshing.
-- Dashboard statistics are updated according to saved tasks.
+- Dashboard statistics update according to saved tasks.
 
 **Note:** Tasks are stored locally in the browser and are not synchronized between different browsers or devices.
 
@@ -114,11 +158,10 @@ TaskFlow uses the browser's Local Storage API to save task information.
 
 ## 📋 Internship Project
 
-**Internship:** ApexPlanet Software Pvt. Ltd. – Web Development Internship
-
-**Task:** Task 2 – Intermediate HTML, CSS, and JavaScript
-
-**Project Name:** TaskFlow – Smart Task Management Website
+- **Organization:** ApexPlanet Software Pvt. Ltd.
+- **Internship:** Web Development Internship
+- **Task:** Task 2 – Intermediate HTML, CSS, and JavaScript
+- **Project:** TaskFlow – Smart Task Management Website
 
 ---
 
@@ -126,8 +169,12 @@ TaskFlow uses the browser's Local Storage API to save task information.
 
 **Developed by:** Sunil J S
 
+**GitHub:** [Sunilgowda2003](https://github.com/Sunilgowda2003)
+
+**Repository:** [TaskFlow](https://github.com/Sunilgowda2003/TaskFlow)
+
 ---
 
-\<p align="center">
-&#x20; \<b>TaskFlow – Organize Your Work. Achieve More. 🚀\</b>
-\</p>
+<p align="center">
+  <b>TaskFlow – Organize Your Work. Achieve More. 🚀</b>
+</p>
